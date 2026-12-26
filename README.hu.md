@@ -3,7 +3,7 @@
 [English](README.md) · [Deutsch](README.de.md) · **Magyar**
 
 Egy igényes, típusbiztos Breakout / Arkanoid-lite **React 18**, **Vite** és **TypeScript** alapokon — kézzel tervezett falak, többütéses és acéltéglák, bónuszok és többlabdás játék, éles, skálázható SVG-ként, játékmotor nélkül — billentyűzettel, egérrel és érintéssel.
-Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizennyolc játékának egyike — [játssz vele a portálon](https://dulzoltan.hu/arcade/#/play/breakout).
+Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonegy játékának egyike — [játssz vele a portálon](https://dulzoltan.hu/arcade/#/play/breakout).
 
 [![CI](https://github.com/ZoliQua/Breakout-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Breakout-Game/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -55,6 +55,9 @@ Minden játék önálló repo, amely a portálba is beleillik. Közös a dizájn
 | ♟️ Dáma | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Stratégia |
 | 🔳 Szudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logika |
 | 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logika |
+| 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Stratégia |
+| 🀫 Mahjong pasziánsz | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Logikai |
+| 🔤 Szókitaláló | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Szójáték |
 
 ## ✨ Funkciók
 
