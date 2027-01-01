@@ -3,7 +3,7 @@
 **English** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
 A polished, type-safe Breakout / Arkanoid-lite built with **React 18**, **Vite** and **TypeScript** — hand-designed walls, multi-hit and steel bricks, power-ups and multiball, rendered as a crisp scalable SVG with no game engine — keyboard, mouse and touch.
-Runs on its own **and** as one of the twenty-one games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** — [play it in the portal](https://dulzoltan.hu/arcade/#/play/breakout).
+Runs on its own **and** as one of the twenty-four games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** — [play it in the portal](https://dulzoltan.hu/arcade/#/play/breakout).
 
 [![CI](https://github.com/ZoliQua/Breakout-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Breakout-Game/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -58,6 +58,9 @@ Every game is a standalone repo that also plugs into the portal. They share one 
 | 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Strategy |
 | 🀫 Mahjong Solitaire | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Puzzle |
 | 🔤 Word Guess | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Word |
+| ⭕ Mill | [Mill-Game](https://github.com/ZoliQua/Mill-Game) | Strategy |
+| 🎲 Dice Poker | [Dice-Poker-Game](https://github.com/ZoliQua/Dice-Poker-Game) | Dice |
+| 🚀 Missile Defence | [Missile-Defense-Game](https://github.com/ZoliQua/Missile-Defense-Game) | Shooter |
 
 ## ✨ Features
 
